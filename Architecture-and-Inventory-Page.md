@@ -1,0 +1,14 @@
+![image](https://user-images.githubusercontent.com/47860515/93684189-42fdb280-fa7d-11ea-820c-77d3af5a77f4.png)
+
+
+| System | Network | IP | Notes |
+| ------ | ------- | ---- | ---- | 
+| Super-IPMI12 | Foster | 192.168.3.37 | Bare Metals 1 |
+| Super12 | Foster | 192.168.3.22 | Bare Metals 1 |
+| Vyos-480x fw (Eth0) | Foster | 192.168.3.52 | Bare Metals 1|
+| Vyos-480x Eth1 | 480-WAN | 10.0.17.2 | Bare Metals 1 |
+| Vcenter | 480-WAN | 10.0.17.3 | Milestone 3.2 Vcenter |
+| dc1 | 480-WAN | 10.0.17.4 |  |
+| Fog | 480-WAN | 10.0.17.5 |  |
+| Xubuntu-Wan | 480-WAN | 10.0.17.100 | Bare metals 1|
+ 
