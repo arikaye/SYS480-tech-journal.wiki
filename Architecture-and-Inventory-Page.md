@@ -7,8 +7,8 @@
 | [Super12](https://github.com/arikaye/SYS480-tech-journal/wiki/SYS480) | Foster | 192.168.3.22 | Bare Metals 1 |
 | [Vyos-480x fw (Eth0)](https://github.com/arikaye/SYS480-tech-journal/wiki/SYS480) | Foster | 192.168.3.52 | Bare Metals 1|
 | [Vyos-480x Eth1](https://github.com/arikaye/SYS480-tech-journal/wiki/SYS480) | 480-WAN | 10.0.17.2 | Bare Metals 1 |
-| [Vcenter](https://github.com/arikaye/SYS480-tech-journal/wiki/SYS480) | 480-WAN | 10.0.17.3 | Milestone 3.2 Vcenter |
-| dc1 | 480-WAN | 10.0.17.4 |  |
+| [Vcenter-ari](https://github.com/arikaye/SYS480-tech-journal/wiki/SYS480) | 480-WAN | 10.0.17.3 | Milestone 3.2 Vcenter |
+| [Dc-ari](https://github.com/arikaye/SYS480-tech-journal/wiki/SYS480) | 480-WAN | 10.0.17.4 |  |
 | Fog | 480-WAN | 10.0.17.5 |  |
 | [Xubuntu-Wan](https://github.com/arikaye/SYS480-tech-journal/wiki/SYS480) | 480-WAN | 10.0.17.100 | Bare metals 1|
  
