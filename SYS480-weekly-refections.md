@@ -8,5 +8,5 @@
 
 * terns out the issues are different. When using RDP with the Administrator user name there was a successful connection.
 
-##Milestone Vcenter
+## Milestone Vcenter
 * when logging into vcenter my credentials were denied. Don't think I entered anything wrong during the initial setup. Hopefully this is fixable.
