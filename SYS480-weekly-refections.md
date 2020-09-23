@@ -8,5 +8,9 @@
 
 * terns out the issues are different. When using RDP with the Administrator user name there was a successful connection.
 
+* even after working with Devin, still could not figure out why SSH will not work. Devin thinks it might be something in the program itself. will see what happens once we try again to fix it 
+
 ## Milestone Vcenter
 * when logging into vcenter my credentials were denied. Don't think I entered anything wrong during the initial setup. Hopefully this is fixable.
+
+Needed to delete the Vcenter VM entirely and recreate it. fortunately this time I managed to get in to vcenter and complete the deliverable. I think I miss typed something during the initial configuration(specifically the SSO tap).regardless of what the error was, I got it to work.  
