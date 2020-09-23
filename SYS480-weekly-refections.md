@@ -10,6 +10,7 @@
 
 * even after working with Devin, still could not figure out why SSH will not work. Devin thinks it might be something in the program itself. will see what happens once we try again to fix it 
 
+* turns out the issue is that I missed the collen in the item properties command for ssh.
 ## Milestone Vcenter
 * when logging into vcenter my credentials were denied. Don't think I entered anything wrong during the initial setup. Hopefully this is fixable.
 
