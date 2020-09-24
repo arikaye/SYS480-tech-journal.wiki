@@ -2,6 +2,8 @@
 
 ## Fog 4.1 Baseline Centos and First Boot
 * Get the CentOS-7 DVD image and put it into the datastore(on ESXi) 
+* create a New VM. linux ubuntu, defult settings
+ 
 
 ## Fog 4.2 Powershell, PowerCLI and vCenter Connection
 
