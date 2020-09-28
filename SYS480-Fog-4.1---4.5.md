@@ -32,8 +32,28 @@
 
 
 ## Fog 4.2 Powershell, PowerCLI and vCenter Connection
+* on Xubuntu terminal, process of using snap to install powershell and other resources
+###### sudo snap install powershell --classic
+* to install Microsoft visual code
+###### sudo snap install code --classic
+###### code --install-extension ms-vscode.Powershell
+* now once everying is installed use the command to get into powershell from the terminal
+###### pwsh
 
+**in powershell**
+* install vsphere powerCLI (say yes to all [A])
+###### Install-Module VMWare.PowerCLI -Scope CurrentUser
+* can confirm of installation
+###### Get-Module VMWare.PowerCLI -ListAvaliable
 
+**testing the connection to vcenter**
+###### Set-PowerCLIConfiguration -InvalidCertificateAction ignore
+###### Set-PowerCLIConfiguration -ParticipateInCeip $false -Scope User
+* now connect to vcenter (the user is administrator@vsphere.local) with its password.
+###### Connect-VIServer -Server Vcenter-ari.ari.local
+* if connected properly, you can check all avaliable VMs
+###### Get-VM
+ 
 ## Fog 4.3 Creating BASE-VMS with PowerCLI
 
 
