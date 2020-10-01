@@ -87,6 +87,7 @@
 * Do the same process for each base snapshot available
 * you will need to edit the $basevm and $snapshot variable for each vm.
 * you can delete the linked versions of the VMs.
+* after you clone each vm take a base snapshot of each one.
 
 
 ## Fog 4.4 Installing FOG
