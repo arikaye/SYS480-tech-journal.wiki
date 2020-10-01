@@ -55,7 +55,7 @@
 ###### Get-VM
  
 ## Fog 4.3 Creating BASE-VMS with PowerCLI
-
+* In Vsphere create a folder in the VMs and templates tab called BASE-VMs.
 
 ## Fog 4.4 Installing FOG
 
