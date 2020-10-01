@@ -85,6 +85,7 @@
 * After the linked vm is made clone it to a vm and follow the setup setting as usual (thin-provisioning, datastore 2, location in BASE-VMS)
 
 * Do the same process for each base snapshot available
+* you will need to edit the $basevm and $snapshot variable for each vm.
 * you can delete the linked versions of the VMs.
 
 
