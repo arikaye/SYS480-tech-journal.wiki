@@ -14,4 +14,9 @@
 ## Milestone Vcenter
 * when logging into vcenter my credentials were denied. Don't think I entered anything wrong during the initial setup. Hopefully this is fixable.
 
-Needed to delete the Vcenter VM entirely and recreate it. fortunately this time I managed to get in to vcenter and complete the deliverable. I think I miss typed something during the initial configuration(specifically the SSO tap).regardless of what the error was, I got it to work.  
+* Needed to delete the Vcenter VM entirely and recreate it. fortunately this time I managed to get in to vcenter and complete the deliverable. I think I miss typed something during the initial configuration(specifically the SSO tap).regardless of what the error was, I got it to work.
+
+## Milestone Fog 4.1 -4.5
+* Milestone 4.1 was completed without issue
+* Milestone 4.2 was completed without issue
+* Milestone 4.3 was completed without issue   
