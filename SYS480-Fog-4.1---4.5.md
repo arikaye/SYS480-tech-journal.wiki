@@ -57,6 +57,37 @@
 ## Fog 4.3 Creating BASE-VMS with PowerCLI
 * In Vsphere create a folder in the VMs and templates tab called BASE-VMs.
 
+* In the terminal on Xubuntu, go into powershell 
+* this is for getting specific info on a VM
+###### $basevm = Get-VM -Name "Cent0S 7"
+###### $basevm
+
+* Do the same to get a snapshot
+###### $snapshot = Get-Snapshot -VM $basevm -name "base"
+###### $snapshot
+
+* Do the same thing for the vmhost
+###### $vmhost = Get-VMHost -name super12.cyber.local
+###### $vmhost
+
+* Do the same to get a Datastore
+###### $dstore = Get-datastore -Name datastore2-EXSI12
+###### $dstore
+
+* Do the same for folders
+###### $folder = Get-Folder -Name "BASE-VMS"
+###### $folder
+
+**creating a new link clone**
+* now that all the variables are made, create a clone using said variables
+###### $newvm = New-VM -Name "CentOS 7-base-f20-linked" -VM $basevm -LinkedClone -ReferenceSnapshot $snapshot -VMHost $vmhost -Datastore $dstore -Location $folder
+
+* After the linked vm is made clone it to a vm and follow the setup setting as usual (thin-provisioning, datastore 2, location in BASE-VMS)
+
+* Do the same process for each base snapshot available
+* you can delete the linked versions of the VMs.
+
+
 ## Fog 4.4 Installing FOG
 
 
