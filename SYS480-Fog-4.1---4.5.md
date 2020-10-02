@@ -117,7 +117,31 @@
 *edit fstab file
 ###### nano /etc/fstab
 
-*enter at the botom of the file:
-###### /dev/sdb1        /images ext4      defaults     0 0
+*enter at the bottom of the file: (make sure it is correct)
+###### /dev/sdb#        /images ext4      defaults     0 0
+![image](https://user-images.githubusercontent.com/47860515/94939920-cf0dd200-04a0-11eb-9fc1-4e1f724dd128.png)
+
+* create the images folder
+###### mkdir /images
+
+* mount it
+###### mount -a
+
+* can view if it mounted correctly with:
+###### mount
+
+**installing fog**
+* drop down from root
+* install git
+###### sudo yum install git
+* get fog project from git
+###### mkdir foginstall
+###### cd foginstall/
+###### git clone https://github.com/fogproject/fogproject.git
+###### cd fogproject/bin/
+###### sudo ./installfog.sh
+
+* follow the instalation process to mach the image
+
 
 ## Fog 4.5 Capture and Deploy
