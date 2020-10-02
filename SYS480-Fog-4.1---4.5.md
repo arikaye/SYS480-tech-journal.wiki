@@ -89,10 +89,35 @@
 * you can delete the linked versions of the VMs.
 * after you clone each vm take a base snapshot of each one.
 
-
 ## Fog 4.4 Installing FOG
+**inital set up**
+* give Fog the ip address 10.0.17.5/24
+*set gateway and dns server (10.0.17.2, 10.0.17.4)
+* connect it to the domain (make sure DC had A & PTR records for Fog)
+* add a sudo user
 
+**using the other datastore**
+* elevate to root
+###### fdisk -l
 
+* configure disk
+###### fdisk /dev/sdb
 
+* create a new partion (press enter for the rest for defaults.)
+###### n
+###### p
+###### press 'w' at the when completed to write
+
+* should have a new partion (sdb#), check with:
+###### fdisk -l
+
+* format the sdb# partion
+###### mkfs.ext4 /dev/sdb#
+ 
+*edit fstab file
+###### nano /etc/fstab
+
+*enter at the botom of the file:
+###### /dev/sdb1        /images ext4      defaults     0 0
 
 ## Fog 4.5 Capture and Deploy
