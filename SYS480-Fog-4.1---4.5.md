@@ -142,6 +142,7 @@
 ###### sudo ./installfog.sh
 
 * follow the instalation process to mach the image
+![image](https://user-images.githubusercontent.com/47860515/94942954-fff00600-04a4-11eb-9585-3a65c32969b8.png)
 
 
 ## Fog 4.5 Capture and Deploy
