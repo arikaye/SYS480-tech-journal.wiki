@@ -141,8 +141,13 @@
 ###### cd fogproject/bin/
 ###### sudo ./installfog.sh
 
-* follow the instalation process to mach the image
+* follow the installation process to Match the image
 ![image](https://user-images.githubusercontent.com/47860515/94942954-fff00600-04a4-11eb-9585-3a65c32969b8.png)
+
+
+*before moving on ssh through the xubuntu terminal and match the image by adding the services
+###### firewall-cmd --add-services XXXXX --permanent
+
 
 
 ## Fog 4.5 Capture and Deploy
