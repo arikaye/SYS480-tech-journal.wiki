@@ -145,8 +145,9 @@
 ![image](https://user-images.githubusercontent.com/47860515/94942954-fff00600-04a4-11eb-9585-3a65c32969b8.png)
 
 
-*before moving on ssh through the xubuntu terminal and match the image by adding the services
+* before moving on ssh through the xubuntu terminal and match the image by adding the services
 ###### firewall-cmd --add-services XXXXX --permanent
+![image](https://user-images.githubusercontent.com/47860515/95023686-65cac200-064c-11eb-9f73-041d922029a9.png)
 
 
 
