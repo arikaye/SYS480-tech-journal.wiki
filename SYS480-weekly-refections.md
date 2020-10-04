@@ -19,4 +19,5 @@
 ## Milestone Fog 4.1 -4.5
 * Milestone 4.1 was completed without issue
 * Milestone 4.2 was completed without issue
-* Milestone 4.3 was completed without issue   
+* Milestone 4.3 was completed without issue
+* Milestone 4.4 there was one small issue regarding using ssh to get into fog from xubuntu. it is not able to get into it with a user name but able to with root.    
