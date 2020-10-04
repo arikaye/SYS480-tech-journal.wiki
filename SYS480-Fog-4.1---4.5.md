@@ -152,7 +152,9 @@
 ###### firewall-cmd --add-services XXXXX --permanent
 ![image](https://user-images.githubusercontent.com/47860515/95023686-65cac200-064c-11eb-9f73-041d922029a9.png)
 
-* now go to the website https://fog-ip/fog/managment and when there click the update button. then go back to the fog vm and press enter.
+* now go to the website https://fog/fog/managment and when there click the update button. then go back to the fog vm and press enter.
+
+once everything has finished installing log into fog and change the password for the default login. 
 
 
 ## Fog 4.5 Capture and Deploy
