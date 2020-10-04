@@ -144,11 +144,15 @@
 * follow the installation process to Match the image
 ![image](https://user-images.githubusercontent.com/47860515/94942954-fff00600-04a4-11eb-9585-3a65c32969b8.png)
 
+* keep moving on with defaults.
+
+![image](https://user-images.githubusercontent.com/47860515/95023744-b5a98900-064c-11eb-8205-934466c7d726.png)
 
 * before moving on ssh through the xubuntu terminal and match the image by adding the services
 ###### firewall-cmd --add-services XXXXX --permanent
 ![image](https://user-images.githubusercontent.com/47860515/95023686-65cac200-064c-11eb-9f73-041d922029a9.png)
 
+* now go to the website https://fog-ip/fog/managment and when there click the update button. then go back to the fog vm and press enter.
 
 
 ## Fog 4.5 Capture and Deploy
