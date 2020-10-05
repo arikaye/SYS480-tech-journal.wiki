@@ -20,4 +20,5 @@
 * Milestone 4.1 was completed without issue
 * Milestone 4.2 was completed without issue
 * Milestone 4.3 was completed without issue
-* Milestone 4.4 there was one small issue regarding using ssh to get into fog from xubuntu. it is not able to get into it with a user name but able to with root.    
+* Milestone 4.4 there was one small issue regarding using ssh to get into fog from xubuntu. it is not able to get into it with a user name but able to with root.
+* Milestone 4.5 after the fog-capture-target when thtough the instalation process that was suppose to link it to fog. however fog is not displaying any hosts when some should be listed.    
