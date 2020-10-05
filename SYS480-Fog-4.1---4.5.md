@@ -161,5 +161,16 @@
 * create a linked clone of xubuntu called (xubuntu-fog-capture-target). use the command from 4.3 to create the link clone.
 * once made go to vphere and edit its settings. go to Vm Options -> Boot settings -> check force into bios on next boot on.
 
-**In Fog management
-* create a new image in the images tab. match the image. 
+**In Fog management**
+* create a new image in the images tab. match the image.
+![image](https://user-images.githubusercontent.com/47860515/95097118-1bece500-06fb-11eb-822b-388258fdf492.png)
+
+* turn on the xubuntu-fog-capture-target vm 
+
+* in the bios go to the boot menu and move the vmware option to the top and save. the when the machine boots act quickly as the fios screen will disappear if not acted upon.
+
+* in AD go to dhcp and turn on scope options 066 & 067
+
+* once scope setting are applyed go the capture target and select quick registration. once the vm displays dhcp initilization messege, turn off the vm and turn back on boot to bios option.
+
+* go to fog and see if there are any hosts listed. 
