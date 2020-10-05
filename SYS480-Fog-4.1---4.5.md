@@ -154,7 +154,12 @@
 
 * now go to the website https://fog/fog/managment and when there click the update button. then go back to the fog vm and press enter.
 
-once everything has finished installing log into fog and change the password for the default login. 
+* once everything has finished installing log into fog and change the password for the default login. default is fog and password
 
 
 ## Fog 4.5 Capture and Deploy
+* create a linked clone of xubuntu called (xubuntu-fog-capture-target). use the command from 4.3 to create the link clone.
+* once made go to vphere and edit its settings. go to Vm Options -> Boot settings -> check force into bios on next boot on.
+
+**In Fog management
+* create a new image in the images tab. match the image. 
