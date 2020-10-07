@@ -178,3 +178,8 @@
 * on the host listed, in its settings, change the Host image to Xubuntu.
 
 * in the Tasks tab of fog, select the host with the Xubuntu image and create a capture task.
+
+* turn on the capture target but make sure you boot in bios.
+
+**In Vcenter gui**
+* once the capture is complete create a new VM called "Xubuntu-fog-deploy" 
