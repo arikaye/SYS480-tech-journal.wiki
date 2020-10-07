@@ -182,4 +182,9 @@
 * turn on the capture target but make sure you boot in bios.
 
 **In Vcenter gui**
-* once the capture is complete create a new VM called "Xubuntu-fog-deploy" 
+* once the capture is complete create a new VM called "Xubuntu-fog-deploy"
+![image](https://user-images.githubusercontent.com/47860515/95381385-138cd980-08b6-11eb-950e-f609990eb2f8.png)
+
+* before booting it up, turn on boot into bios.
+
+* set the boot to vmware in the bios and preform a deploy image with the selected capture as the image to deploy.
