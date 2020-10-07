@@ -23,4 +23,5 @@
 * Milestone 4.4 there was one small issue regarding using ssh to get into fog from xubuntu. it is not able to get into it with a user name but able to with root.
 * Milestone 4.5 after the fog-capture-target when thtough the instalation process that was suppose to link it to fog. however fog is not displaying any hosts when some should be listed.
 * turns out the error was cause by not being on the 480-WAN.
-* another error popped up with the capture. whenever the capture target vm boots up it runs into a error and the capture fails then it will restart and get a capture error again in an endless loop.  
+* another error popped up with the capture. whenever the capture target vm boots up it runs into a error and the capture fails then it will restart and get a capture error again in an endless loop.
+* it is unknown what caused the error to pop up. however when I remade both the image and capture vm, everything worked out.  
