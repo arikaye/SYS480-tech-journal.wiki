@@ -159,7 +159,7 @@
 
 ## Fog 4.5 Capture and Deploy
 * create a linked clone of xubuntu called (xubuntu-fog-capture-target). use the command from 4.3 to create the link clone.
-* once made go to vphere and edit its settings. go to Vm Options -> Boot settings -> check force into bios on next boot on.
+* once made go to vphere and edit its settings. go to Vm Options -> Boot settings -> check force into bios on next boot on. and change the network to 480-WAN
 
 **In Fog management**
 * create a new image in the images tab. match the image.
@@ -174,3 +174,7 @@
 * once scope setting are applyed go the capture target and select quick registration. once the vm displays dhcp initilization messege, turn off the vm and turn back on boot to bios option.
 
 * go to fog and see if there are any hosts listed. 
+
+* on the host listed, in its settings, change the Host image to Xubuntu.
+
+* in the Tasks tab of fog, select the host with the Xubuntu image and create a capture task.
