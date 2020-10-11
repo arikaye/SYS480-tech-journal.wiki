@@ -43,11 +43,13 @@
 
 `Write-Host 'list of avalable VMHosts'`
 
-`Get-VMHost`
+`VMHosts = Get-VMHost`
+
+`foreach ($VMHost in $VMHosts){write-host $VMHost.name}`
 
 `$vmhost_name = Read-Host -Prompt 'what is the host you wish to use?'`
 
-`$vmhost = Get-VMhost -Name $vmhost_name`
+`$svmhost = Get-VMhost -Name $vmhost_name`
 
 `Write-Host 'you picked' $vmhost_name`
 
@@ -55,7 +57,9 @@
 
 `Write-Host 'list of available datastores'`
 
-`Get-Datastore`
+`$datastores = Get-Datastore`
+
+`foreach ($datastore in $datastores){write-host $datastore.name}`
 
 `$dstore_name = Read-Host -Prompt 'what is the datastore you wish to use?'`
 
@@ -80,17 +84,19 @@
 
 `       Write-Host 'list of avalable snapshots for the VM you chose'`
 
-`       Get-Snapshot -VM $basevm_name`
+`       $snapshots = Get-Snapshot -VM $basevm_name`
+
+`       foreach ($snapshot in $snapshots){write-host $snapshot.name}`
 
 `       $snapshot_name = Read-Host -Prompt 'what is the snapshot you wish to select?'`
 
-`       $snapshot = Get-Snapshot -VM $basevm_name -name $snapshot_name`
+`       $ssnapshot = Get-Snapshot -VM $basevm_name -name $snapshot_name`
 
 `       Write-Host 'you picked' $snapshot_name`
  
 `       $clone_name = Read-Host -Prompt 'what do you want to call this linked clone? [please add (-linked) to the end of your name]'`
  
-`       $newvm = New-VM -Name $clone_name -VM $basevm -LinkedClone -ReferenceSnapshot $snapshot -VMHost $vmhost -Datastore $dstore -Location $save_location}`
+`       $newvm = New-VM -Name $clone_name -VM $basevm -LinkedClone -ReferenceSnapshot $snapshot -VMHost $svmhost -Datastore $dstore -Location $save_location}`
 
 * Current state of Vm clone will use the variables asked before, it doesn't need a screenshot 
 
@@ -98,7 +104,7 @@
 
 `       $clone_name = Read-Host -Prompt 'what do you want to call this clone?'`
 
-`       $newvm = New-VM -Name $basevm -VMHost $vmhost -Datastore $dstore -Location $save_location}`
+`       $newvm = New-VM -Name $basevm -VMHost $svmhost -Datastore $dstore -Location $save_location}`
 
 * else statement to make sure one of the options is used.
 
