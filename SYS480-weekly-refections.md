@@ -30,3 +30,6 @@
 * The initial Vcenter configuration for domain user log on went well. I can now log into vsphere with just "ari" and not administrator@vsphere.local.
 * the cloner code is going well. I have every piece there, but I do want to figure out how to select an option instead of needing to type what I want as variables. However something feels off, going to ask Devin if he can take a look.
 * Devin saw the code and we use a 'foreach' loop for variables to avoid getting all the information of a variable.
+
+## Lab 6.1 & 6.2
+* (6.1) The code went ok, was a little confused at first with how it should be formated but with some advice from Devin it all worked out.
