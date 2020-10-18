@@ -1,11 +1,13 @@
 ## 6.1: Blue Network and vyos Provisioning with Ansible
 **Code for creating a virtual switch and port group**
 
-[Code for cloner](https://github.com/arikaye/SYS480-tech-journal/blob/master/480-code/Cloner.ps1)
+[Code for cloner](https://github.com/arikaye/SYS480-tech-journal/blob/master/480/480-code/Cloner.ps1)
 
-[Code for switch and port group](https://github.com/arikaye/SYS480-tech-journal/blob/master/480-code/Switch.ps1)
+[Code for switch and port group](https://github.com/arikaye/SYS480-tech-journal/blob/master/480/480-code/Switch.ps1)
 
-[Cloner json](https://github.com/arikaye/SYS480-tech-journal/blob/master/480-code/Cloner.json)
+[Cloner json](https://github.com/arikaye/SYS480-tech-journal/blob/master/480/480-code/Cloner.json)
 
 
 ## 6.2 Ansible and fw-blueX
+
+[utility functions code (changing network interfaces and getting IPs from VMs)](https://github.com/arikaye/SYS480-tech-journal/blob/master/480/480-code/Switch.ps1)
