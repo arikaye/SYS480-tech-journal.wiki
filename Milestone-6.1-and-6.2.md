@@ -10,4 +10,4 @@
 
 ## 6.2 Ansible and fw-blueX
 
-[utility functions code (changing network interfaces and getting IPs from VMs)](https://github.com/arikaye/SYS480-tech-journal/blob/master/480/480-code/Switch.ps1)
+[Utility functions code (changing network interfaces and getting IPs from VMs)](https://github.com/arikaye/SYS480-tech-journal/blob/master/480/480-code/utility.ps1)
