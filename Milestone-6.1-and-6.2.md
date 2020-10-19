@@ -17,3 +17,10 @@
 
 [ansible](https://github.com/arikaye/SYS480-tech-journal/tree/master/480/ansible)
 
+* to issue a play book the files used need to have the correct file paths in order to used other necessary files
+
+* with the files here, use command: 
+###### ansible-playbook -i ansible_provisions_6.2.txt -u vyos --ask-pass vyos-config.yml
+
+* the vyos-config.yml file is linked to the config.sh.j2 file which executes the setup of the firewall.  
+
