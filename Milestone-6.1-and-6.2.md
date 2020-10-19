@@ -22,5 +22,7 @@
 * with the files here, use command: 
 ###### ansible-playbook -i ansible_provisions_6.2.txt -u vyos --ask-pass vyos-config.yml
 
-* the vyos-config.yml file is linked to the config.sh.j2 file which executes the setup of the firewall.  
+* the vyos-config.yml file is linked to the config.sh.j2 file which executes the setup of the firewall. 
+
+* the dhcp code is much like the the one used to add the firewall rules, the codes are in the ansible file. 
 
