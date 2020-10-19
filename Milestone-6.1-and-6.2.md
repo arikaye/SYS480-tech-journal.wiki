@@ -24,5 +24,5 @@
 
 * the vyos-config.yml file is linked to the config.sh.j2 file which executes the setup of the firewall. 
 
-* the dhcp code is much like the the one used to add the firewall rules, the codes are in the ansible file. 
+* the dhcp code is much like the the one used to add the firewall rules, the codes are in the ansible folder. 
 
