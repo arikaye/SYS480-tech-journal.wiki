@@ -39,4 +39,5 @@
 * managed to fix it, I first had to re enable eth0 to use a dhcp address since the script deleted it when it ran. and since I didn't notice the typeo untill after i starting testing my dhcp commands I had to start over from the begining with a snapshot with the typo before I started testing dhcp, add dhcp to eth0, reboot and run the playbook again but this time without the error.
 
 ## lab 7.1 & 7.2
-* ran into an issue with the firewall apparently there was no static route for the firewall to to pass "signals" to the Blue-LAN firewall. Took a bit, but Devin managed to help me out and figure out what was wrong with my static route.  
+* ran into an issue with the firewall apparently there was no static route for the firewall to to pass "signals" to the Blue-LAN firewall. Took a bit, but Devin managed to help me out and figure out what was wrong with my static route. 
+* Something is wrong with the ansible code specifically it is not setting the IP address yet all the tasks were completed without issue. 
