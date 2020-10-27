@@ -12,8 +12,8 @@
 
 * using ansible to ping all the centos VMs, same with ubuntu
 ###### ansible centos_server -m ping -i (ansible_provisions) -u deployer --ask-pass
-[ansible_provisions_7.txt]()
-[ansible_provisions_7.2.txt]()
+- [ansible_provisions_7.txt]()
+- [ansible_provisions_7.2.txt]()
 
 * to remember a keypair in the current session
 ###### eval $(ssh-agent)
@@ -21,12 +21,12 @@
 
 * to push out a public key, same for ubuntu
 ###### ansible-playbook -i ./ansible_provisions -u deployer -K --ask-pass push-key.yml
-[push-key.yml]()
+- [push-key.yml]()
 
 * to edit the configureation of both centos and ubuntu vms
 ###### ansible-playbook -i ansible_provisions_#_networking XXXX-networking.yml
-[ansible_provisions_7_networking.txt]()
-[ansible_provisions_7.2_networking.txt]()
-[centos-networking.yml]() 
-[ubuntu-networking.yml]()
-[ifcfg-script.j2]()
+- [ansible_provisions_7_networking.txt]()
+- [ansible_provisions_7.2_networking.txt]()
+- [centos-networking.yml]() 
+- [ubuntu-networking.yml]()
+- [ifcfg-script.j2]()
