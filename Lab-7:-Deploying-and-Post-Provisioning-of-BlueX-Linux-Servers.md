@@ -30,4 +30,6 @@
 - [centos-networking.yml](https://github.com/arikaye/SYS480-tech-journal/blob/master/480/ansible/centos-networking.yml) 
 - [ubuntu-networking.yml](https://github.com/arikaye/SYS480-tech-journal/blob/master/480/ansible/ubuntu-networking.yml)
 - [ifcfg-script.j2](https://github.com/arikaye/SYS480-tech-journal/blob/master/480/ansible/files/centos/ifcfg-script.j2)
-- [ubuntu-sript-j2](https://github.com/arikaye/SYS480-tech-journal/blob/master/480/ansible/files/ubuntu/netplan-script.j2)
+- [ubuntu-script-j2](https://github.com/arikaye/SYS480-tech-journal/blob/master/480/ansible/files/ubuntu/netplan-script.j2)
+
+* make sure the correct file path to the correct script is in the networking yml
