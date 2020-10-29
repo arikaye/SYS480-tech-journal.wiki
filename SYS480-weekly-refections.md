@@ -41,4 +41,5 @@
 ## lab 7.1 & 7.2
 * ran into an issue with the firewall apparently there was no static route for the firewall to to pass "signals" to the Blue-LAN firewall. Took a bit, but Devin managed to help me out and figure out what was wrong with my static route. 
 * Something is wrong with the ansible code specifically it is not setting the IP address yet all the tasks were completed without issue. 
-* turns out Xubuntu is not recognizing the file uploaded as a configuration file
+* turns out Xubuntu is not recognizing the file uploaded as a network configuration file
+* ended up starting over and creating ubuntu server VMs to finish the lab. Took me till 7:00pm to finish but it worked out in the end.
