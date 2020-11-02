@@ -15,8 +15,8 @@
 
 **dc-blue12**
 * create a linked clone with the base snapshot of the GUIless windows server with cloner and set it to the BLUE-LAN. leave it turned off.
-* get the mac address of the Blue-lan interface, in PowerShell
-###### Get-NetworkAdaptor fw-blue12
+* get the mac address of the DC-Blue interface, in PowerShell
+###### Get-NetworkAdaptor dc-blue12
 
 **issueing out ansible code**
 [Ansible_provisions_8.txt]
