@@ -46,11 +46,19 @@ If everything worked you can ping the domain_controller with the ansible script
 * create Organizational Units in the domain controller
 ###### ansible-playbook -i Ansible-production_8.txt --ask-pass Create-OU-2.yml
 
-*to check to see if they have been made SSH into the domain controller as deployer
+* to check to see if they have been made SSH into the domain controller as deployer
 ###### Get-ADObject -Filter { ObjectCLass -eq 'organizational unit' }  
 
 ### Milestone 8.3
+* create a windows server GUI VM called valhalen
+* On ansible_provisions_8.txt change the static_map_name to valhalen
+###### ansible-playbook -i Ansible-provisions_8.txt --ask-pass -u vyos vyos-static-mapping.yml
+* enter the ip you want (10.0.5.6)
+* then enter the MAC address for the network adaptor for valhalen
 
+* if it worked check the blue-fw and check the DHCP server to see if the MAC address is mapped.
+
+  
 
 ### Milestone 8.4
 
