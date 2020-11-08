@@ -47,7 +47,7 @@ If everything worked you can ping the domain_controller with the ansible script
 ###### ansible-playbook -i Ansible-production_8.txt --ask-pass Create-OU-2.yml
 
 *to check to see if they have been made SSH into the domain controller as deployer
-###### Get-ADObject { ObjectCLass -eq 'organizational unit' }  
+###### Get-ADObject -Filter { ObjectCLass -eq 'organizational unit' }  
 
 ### Milestone 8.3
 
