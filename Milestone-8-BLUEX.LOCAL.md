@@ -2,12 +2,17 @@
 ### Milestone 8.1 Deploying a DC
 **creating a GUIless windows server**
 * create a GUIless windows server with the WIN-server iso
-* add local admin "deployer"
-###### net user /add deployer key=password
-###### net localgroup Administrators deployer /add
+* through powershell add a delployer user to the admins group
+###### $Password = Read-Host -AsSecureString
+###### New-LocalUser "name" -Password $Password -FullName "name" -Description "CompleteVisibility"
+###### Add-LocalGroupMember -Group Administrators -Member name   
 * sysconfig timezone, manual downloads, and install all updates
 ###### sysconfig
-* add sshd
+* add the sshd service and ssh to use powershell
+###### Add-WindowsCapability -Online -Name OpenSSH.Server~~~~0.0.1.0
+###### start-service sshd
+###### Set-ItemProperty "HKLM:\Software\Microsoft\Powershell\1\Shellids -name ConsolePrompting -value $true
+###### New-ItemProperty -Path HKLM:\Software\OpenSSH -Name DefaultShell -Value "C:\Windows\System32\WindowsPowershell\v1.0\powershell.exe" -Properytype String  -Force
 * sysprep the system, check the generalize box and set it to shutdown
 ###### cd \Windows\System32\Sysprep
 ###### sysprep
@@ -19,7 +24,35 @@
 ###### Get-NetworkAdaptor dc-blue12
 
 **issueing out ansible code**
-[Ansible_provisions_8.txt]
-[vyos_static_mapping.yml]
+- [Ansible_provisions_8.txt]
+- [vyos_static_mapping.yml]
+- [Ansible_production_8.txt]
+- [Windows-networking.yml]
+- [Windows-domain.yml]
 * useing the code files above enter the command to issue it to the blue firewall enter in the ip you wish to staticlly map and the MAC address of the port used
 ###### ansible-playbook -i Ansible-provisions_8.txt --ask-pass -u vyos vyos-static-mapping.yml
+
+If everything worked you can ping the domain_controller with the ansible script
+###### ansible domain_controller -m win_ping -i ansible_production_8.txt --ask-pass
+
+* on the domain controller set up the time-zone, domain, and deploy directory
+###### ansible-playbook -i Ansible-production_8.txt --ask-pass Windows-networking.yml
+
+* create a new forest in the domain
+###### ansible-playbook -i Ansible-production_8.txt --ask-pass Windows-domain.yml 
+
+### Milestone 8.2
+- [Create-OU-2.yml]
+* create Organizational Units in the domain controller
+###### ansible-playbook -i Ansible-production_8.txt --ask-pass Create-OU-2.yml
+
+*to check to see if they have been made SSH into the domain controller as deployer
+###### Get-ADObject { ObjectCLass -eq 'organizational unit' }  
+
+### Milestone 8.3
+
+
+### Milestone 8.4
+
+
+### Milestone 8.5
