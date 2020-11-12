@@ -74,9 +74,13 @@ If everything worked you can ping the domain_controller with the ansible script
 
 ### Milestone 8.5
 * enabling high performance power
+
 * [power.yml](https://github.com/arikaye/SYS480-tech-journal/blob/master/480/ansible/power.yml)
-####### ansible-playbook -i ansible_production_8.4.txt --ask-pass -u deployer power.yml
+
+###### ansible-playbook -i ansible_production_8.4.txt --ask-pass -u deployer power.yml
 
 * enable RDP on the vms and firewall for only domain admins
+
 * [rdp.yml](https://github.com/arikaye/SYS480-tech-journal/blob/master/480/ansible/rdp.yml)
-####### ansible-playbook -i ansible_production_8.4.txt --ask-pass -u deployer rdp.yml
+
+###### ansible-playbook -i ansible_production_8.4.txt --ask-pass -u deployer rdp.yml
