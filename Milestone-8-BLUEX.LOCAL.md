@@ -58,9 +58,25 @@ If everything worked you can ping the domain_controller with the ansible script
 
 * if it worked check the blue-fw and check the DHCP server to see if the MAC address is mapped.
 
-  
+[domain-joiner]()
+
+* once it has been mapped run the domain joiner code and enter in the right user info to join it to the domain.
+###### ansible-playbook -i ansible_production_8.txt --ask-pass -u deployer domain-joiner.yml
 
 ### Milestone 8.4
+* create 2 windows linked clones (workstation-1 & workstation-2) and add them to the domain and put them in the workstations OU.
 
+###### ansible-playbook -i ansible_production_8.4.txt --ask-pass -u deployer domain-joiner.yml
+[ansible_production-8.4.txt]
+[windows_software-2.yml]
+* run the windows software code and set it to add the inputted programs to both workstations. 
+###### ansible-playbook -i ansible_production_8.4.txt --ask-pass -u deployer windows_softare-2.yml
 
 ### Milestone 8.5
+* enabling high performance power
+[power.yml]()
+####### ansible-playbook -i ansible_production_8.4.txt --ask-pass -u deployer power.yml
+
+* enable RDP on the vms and firewall for only domain admins
+[rdp.yml]()
+####### ansible-playbook -i ansible_production_8.4.txt --ask-pass -u deployer rdp.yml
