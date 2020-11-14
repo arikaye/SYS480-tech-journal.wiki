@@ -43,3 +43,7 @@
 * Something is wrong with the ansible code specifically it is not setting the IP address yet all the tasks were completed without issue. 
 * turns out Xubuntu is not recognizing the file uploaded as a network configuration file
 * ended up starting over and creating ubuntu server VMs to finish the lab. Took me till 7:00pm to finish but it worked out in the end.
+
+## lab 9
+* the first two parts went ok a few errors here and there but I fixed them
+* the pw.sh file I made is not working. keep getting permission denied when I try to run it. 
