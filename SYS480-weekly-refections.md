@@ -47,3 +47,4 @@
 ## lab 9
 * the first two parts went ok a few errors here and there but I fixed them
 * the pw.sh file I made is not working. keep getting permission denied when I try to run it. 
+* terns out all I needed to do was run chmod -x to get the file working.
