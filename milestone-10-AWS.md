@@ -10,7 +10,7 @@
 * generate keys and send it to the folder you created.
 ###### ssh-keygen -t rsa
 
-###setup
+### setup
 **Get AWS user credentials**
 * log in to your AWS account and go to the classroom. From there click on the account details to get the user identifier keys.
 * create a .aws/folder and a credentials text file 
