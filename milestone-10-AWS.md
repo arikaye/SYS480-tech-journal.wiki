@@ -51,5 +51,11 @@ copy and paste the keys from the account details to the credentials text file
 * find the Subnetid (subnet f5f73ac4) and the Vpcld (vpc-c84983b5) make sure the 2 Vpcids match. save these somewhere too
 * go to the AWScli click launch instance and find the instance ami of the one you want (ami-0885b1f6bd170450c) and save it as well
 * get the security group id you used earlier 
- 
-  
+* once you have all of that copy the format and run it
+
+![image](https://user-images.githubusercontent.com/47860515/99294041-7f495700-2811-11eb-80d9-b94748346517.png)
+
+* go to the awscli and check to see if the instance is running.
+* once running get the public dns name of the instance
+* now ssh into the instance
+###### ssh -i /Desktop/AWS-sys480/sys480-pri ubuntu@ec2-54-89-50-144.compute-1.amazonaws.com
