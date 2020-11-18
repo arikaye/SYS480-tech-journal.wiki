@@ -59,3 +59,15 @@ copy and paste the keys from the account details to the credentials text file
 * once running get the public dns name of the instance
 * now ssh into the instance
 ###### ssh -i /Desktop/AWS-sys480/sys480-pri ubuntu@ec2-54-89-50-144.compute-1.amazonaws.com
+
+### Ansible
+**pinging with ansible**
+* using the ansible-aws.txt code. ping the ubuntu instance
+[amazon-aws.txt](https://github.com/arikaye/SYS480-tech-journal/blob/master/480/ansible/ansible-aws.txt)
+###### ansible aws -m ping -i ansible-aws.txt
+**installing nginx**
+* on the AWSCLI open up a inbound rule for port 80
+* run the code with the nginx.yml file
+[nginx.yml](https://github.com/arikaye/SYS480-tech-journal/blob/master/480/ansible/nigex.yml)
+###### ansible-playbook -i ansible-aws.txt nigex.yml
+* open up a web browser to see if nginx installed successfully. you should see a nginx install message. 
