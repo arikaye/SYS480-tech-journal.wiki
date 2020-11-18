@@ -1,5 +1,5 @@
 ## Creating and configuring a AWS instance through a command terminal
-### preping
+### Preping
 * install python3
 ###### sudo apt install python3-pip
 * now install awscli
@@ -10,7 +10,7 @@
 * generate keys and send it to the folder you created.
 ###### ssh-keygen -t rsa
 
-### setup
+### Setup
 **Get AWS user credentials**
 * log in to your AWS account and go to the classroom. From there click on the account details to get the user identifier keys.
 * create a .aws/folder and a credentials text file 
