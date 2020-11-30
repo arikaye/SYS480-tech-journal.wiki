@@ -48,3 +48,9 @@
 * the first two parts went ok a few errors here and there but I fixed them
 * the pw.sh file I made is not working. keep getting permission denied when I try to run it. 
 * terns out all I needed to do was run chmod -x to get the file working.
+
+## Milestone 10
+* Aside from Freenom not working the lab was finished without issue. Though I will need some clarification from Devin regarding deliverables 6 & 7 as they seem to be the same. 
+
+## Milestone 11
+* the sever is not able to see the ubuntu file even though it has been mounted.
