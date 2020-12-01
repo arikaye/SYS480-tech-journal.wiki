@@ -6,5 +6,5 @@
 * select ubuntu and preform a standard set up with openssh and deployer as a the username
 * once all is done give the box an static IP with netplan
 
-![image](https://user-images.githubusercontent.com/47860515/100800879-325ea680-33f5-11eb-8e97-cccccf9d1b15.png)
+![image](https://user-images.githubusercontent.com/47860515/100801301-cc265380-33f5-11eb-8f1e-30564bea44d7.png)
 * then run "sudo Netplan apply" and "Ip addr" to apply and check if the ip address was set correctly  
