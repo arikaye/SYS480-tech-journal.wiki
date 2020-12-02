@@ -7,4 +7,43 @@
 * once all is done give the box an static IP with netplan
 
 ![image](https://user-images.githubusercontent.com/47860515/100801301-cc265380-33f5-11eb-8f1e-30564bea44d7.png)
-* then run "sudo Netplan apply" and "Ip addr" to apply and check if the ip address was set correctly  
+* then run "sudo Netplan apply" and "Ip addr" to apply and check if the ip address was set correctly
+
+* ssh from another machine to the box with the username and IP used during set up
+###### ssh deployer@192.168.3.22
+
+**installing docker**
+* to install the latest version of docker follow the commands listed
+###### sudo apt-get install \apt-transport-https \ca-certificates \curl \gnupg-agent \software-properties-common 
+
+* get the docker key
+###### curl -fsSL https://download.docker.com/linux/ubuntu/gpg | sudo apt-key add -
+
+* adding a repository
+###### lsb_release -cs
+###### sudo add-apt-repository \"deb [arch=amd64] https://download.docker.com/linux/ubuntu \focal \stable"
+
+* check and see if docker installed correctly, run hello world
+###### sudo docker run hello world
+
+**makeing a new user**
+* on the super box creat a new named user with password and add them to the sudo, adm, and docker groups
+###### adduser ari
+###### usermod -aG sudo ari
+###### usermod -aG adm ari
+###### usermod -aG docker ari
+
+* from another machine ssh as the new user and run the following command to see if user was added to the groups correctly
+###### id (or id ari)
+
+**install docker-compose**
+###### sudo curl -L "https://github.com/docker/compose/release/download/1.27.4/docker-compose-$(uname -s)-$(uname -m)" -o /usr/local/bin/docker-compose
+
+* chmod the file
+###### sudo chmod +x /usr/local/bin/docker-compose
+
+* execute the file
+###### docker-compose -v
+
+
+
