@@ -54,3 +54,4 @@
 
 ## Milestone 11
 * the sever is not able to see the ubuntu file even though it has been mounted.
+* we were unable to figure out why the file was not being mounted but we started over and it worked. the rest of the lab went ok exept a small concern I had with the xubuntu VM.
