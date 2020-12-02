@@ -31,20 +31,20 @@
 * the cloner code is going well. I have every piece there, but I do want to figure out how to select an option instead of needing to type what I want as variables. However something feels off, going to ask Devin if he can take a look.
 * Devin saw the code and we use a 'foreach' loop for variables to avoid getting all the information of a variable.
 
-## Lab 6.1 & 6.2
+## Milestone 6.1 & 6.2
 * (6.1) The code went ok, was a little confused at first with how it should be formatted but with some advice from Devin it all worked out.
 * (6.2) the code for the two functions went ok (set network adaptor & get IP address). there were some formatting issues that were a bit annoying to fix.
 * (6.2) the ansible part of the lab is giving me a few issues as in I have no idea what to do. I got the filing all set now all I need to do is to do what is needed. however I do not have access to some of the videos in the lab. going to ask Devin for help on the ansible and access to the videos.
 * (6.2) when making the config.sh.j2 file, I miss typed Eth0 and put Etho instead. now I can't seem to fix it. the ip says 10.0.5.2 but when I try to ssh into it it comes up as unavailable.
 * managed to fix it, I first had to re enable eth0 to use a dhcp address since the script deleted it when it ran. and since I didn't notice the typeo untill after i starting testing my dhcp commands I had to start over from the begining with a snapshot with the typo before I started testing dhcp, add dhcp to eth0, reboot and run the playbook again but this time without the error.
 
-## lab 7.1 & 7.2
+## Milestone 7.1 & 7.2
 * ran into an issue with the firewall apparently there was no static route for the firewall to to pass "signals" to the Blue-LAN firewall. Took a bit, but Devin managed to help me out and figure out what was wrong with my static route. 
 * Something is wrong with the ansible code specifically it is not setting the IP address yet all the tasks were completed without issue. 
 * turns out Xubuntu is not recognizing the file uploaded as a network configuration file
 * ended up starting over and creating ubuntu server VMs to finish the lab. Took me till 7:00pm to finish but it worked out in the end.
 
-## lab 9
+## Milestone 9
 * the first two parts went ok a few errors here and there but I fixed them
 * the pw.sh file I made is not working. keep getting permission denied when I try to run it. 
 * terns out all I needed to do was run chmod -x to get the file working.
