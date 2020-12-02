@@ -45,5 +45,20 @@
 * execute the file
 ###### docker-compose -v
 
+**sshfs**
+* Install sshfs on the Xubuntu VM
+###### sudo apt-get install sshfs
+
+* Make a file for the super box to mount to in the home directory
+###### mkdir super12-mount
+
+* On the super box clone your git hub repository and add a docker folder to it.
+
+* On the Xubuntu VM, run an echo command that saves a file to the mount folder
+###### echo sshfs-test > super12-mount/sshfs-test
+
+* if you check the home directory there should be a new mount folder and the file in it.
+
+* you can edit these files through studio code (use file -> open folder), any edits made to the file when saved will be applied to the file on the super box
 
 
