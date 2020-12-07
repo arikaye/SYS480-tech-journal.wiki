@@ -93,6 +93,50 @@
 
 ### Docker compose and volumes
 * In studio code create a docker-compose.yml file like the one below
- 
+
+![image](https://user-images.githubusercontent.com/47860515/101382421-f0ff4880-3885-11eb-8b97-6bdb7fcab7d8.png) 
+
+* go into super12 and cd to the docker folder and run the command:
+###### docker-compose up -d
+
+* the code will create 2 containers and start them.
+* you can use the "docker network inspect" to view the network that was created for them.
+
+* the website should be up, so head there configure the apache website and submit a blog post
+
+* you can inspect the docker volume
+###### docker volume inspect docker_mysql-data
+  
+* clean the docker with the prune command then run the yml file again to recreate the containers
+
+* go back to your blog post and it should be there because that information was stored in the docker_mysql-data volume file.
+
+**Bind mounts**
+* Create a bind mounts folder
+###### mkdir /home/ari/bind-mounts
+
+* create a index.html file
+###### echo $(hostname) - $(whoami) > index.html
+
+* Now create an apache container linked to the bind-mounts folder
+###### docker container run --detatch --name apache1 --publish 80:80 --$(pwd)/bind-mount:/usr/local/apache2/htdocs/ httpd
+
+* If you go to the webpage, it should now display the index.html file you created
+
+* go into the apache1 container
+###### docker container exec -it apache1 bash
+
+* you can veiw the index file from there
+###### ls /usr/local/apache2/htdocs
+
+* And add changes to it
+###### echo change-in-container >> index.html
+
+* If you reload your webpage it should change 
 
 ### NGINX with bind-mount
+
+* To create a nginx container that is also linked to the bind -mounts folder
+###### docker container run -it -d --name nginx --publish 8080:80 -network docker_default -v(pwd)/bind-mount:/usr/local/apache2/htdocs/ nginx:alpine
+
+# On a webpage, if you go to your website with the port 8080 you will see the nginx page bound to the same bind-mounts folder.
