@@ -92,5 +92,7 @@
 ###### docker system prune -a
 
 ### Docker compose and volumes
+* In studio code create a docker-compose.yml file like the one below
+ 
 
 ### NGINX with bind-mount
