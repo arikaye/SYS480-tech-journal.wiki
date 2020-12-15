@@ -76,7 +76,26 @@
 
 * If you run "docker node ls" again, the instances should have a Reachable manager status label
 
- 
+**starting Wordpress**
+* Create a network overlay
+###### docker network create --driver Overlay 480-Overlay
+###### docker network ls
 
+* Add the WordPress database
+###### docker service create --name wordpress_db --network 480-Overlay -e MYSQL_PASSWORD=***** -e MYSQL_DATABASE=wordpress -e MYSQL_USER=wordpress -e MYSQL_PASSWORD-***** mysql:5.7
+
+* Add the Wordpress service
+###### docker service create --name wordpress --network 480-Overlay -e WORDPRESS_DB_HOST=wordpress_db:3306  -e WORDPRESS_DB_USER=wordpress -e WORDPRESS_DB_PASSWORD=***** -e WORDPRESS_DB_NAME=wordpress -p 80:80 wordpress:latest
+
+* To check both services installation:
+###### docker service ls
+
+* to get service data
+###### docker service ps wordpress
+###### docker service ps wordpress_db
+
+* Open Swarm1 in a web browser via its hostname and setup wordpress
+* Once setup is complete login and create a post.
+* Open two more tabs in the web browser and enter in the hostnames of the other two instances, you should be seeing the post you published.
 
   
