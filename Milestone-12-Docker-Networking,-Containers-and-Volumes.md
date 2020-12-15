@@ -139,4 +139,4 @@
 * To create a nginx container that is also linked to the bind -mounts folder
 ###### docker container run -it -d --name nginx --publish 8080:80 -network docker_default -v(pwd)/bind-mount:/usr/local/apache2/htdocs/ nginx:alpine
 
-# On a webpage, if you go to your website with the port 8080 you will see the nginx page bound to the same bind-mounts folder.
+* On a webpage, if you go to your website with the port 8080 you will see the nginx page bound to the same bind-mounts folder.
